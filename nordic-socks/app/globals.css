@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FAF6F0;
+  --color-sand: #EFE6D8;
+  --color-beige: #DCCFB8;
+  --color-stone: #B9A98E;
+  --color-charcoal: #2C2822;
+  --color-clay: #B57960;
+
+  --font-serif: var(--font-fraunces), serif;
+  --font-sans: var(--font-inter), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAF6F0;
+}
+
+::selection {
+  background-color: #DCCFB8;
+}

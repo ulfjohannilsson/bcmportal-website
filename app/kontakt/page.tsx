@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-const CONTACT_EMAIL = "hello@bcmportal.app";
+const CONTACT_EMAIL = "kommer snart";
 
 export default function Kontakt() {
   const [name, setName] = useState("");
